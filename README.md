@@ -1,3 +1,19 @@
+## BioAspire: Aspire with biomedical entity guidance
+
+This repository builds on [Aspire](https://github.com/allenai/aspire) (Mysore, Cohan, Hope, NAACL 2022), the original code by AllenAI. It was my NLP lab project at the Hebrew University.
+
+**What I added:**
+- Biomedical entity extraction over the corpus with scispaCy, parallelized with Polars
+- Integration of the extracted entities into Aspire (`AspireNER`, `BertNER`)
+- One model class covering both the optimal-transport and text-supervision variants
+- Training, batching and evaluation extended to non-BERT models such as Qwen2
+
+**Full write-up:** [BioAspire-NLP-Lab-Report.pdf](BioAspire-NLP-Lab-Report.pdf) (also at [idopinto.com](https://idopinto.com/BioAspire-NLP-Lab-Report.pdf))
+
+*The original Aspire README follows below.*
+
+---
+
 ### Aspire
 Repository accompanying paper for modeling fine grained similarity between documents: 
 
