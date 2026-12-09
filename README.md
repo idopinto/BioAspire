@@ -12,7 +12,7 @@ This repository builds on [Aspire](https://github.com/allenai/aspire) (Mysore, C
 - Added: `src/pre_process/extract_biomedical_entities.py`, `src/learning/facetid_models/decoder_only_models.py`, `src/learning/facetid_models/loss_functions.py`
 - Modified: `src/learning/facetid_models/disent_models.py`, `src/learning/trainer.py`, `src/learning/main_fsim.py`, `src/evaluation/utils/models.py`
 
-**Full write-up:** [BioAspire-NLP-Lab-Report.pdf](BioAspire-NLP-Lab-Report.pdf) (also at [idopinto.com](https://idopinto.com/BioAspire-NLP-Lab-Report.pdf))
+**Full write-up:** [BioAspire-NLP-Lab-Report.pdf](BioAspire-NLP-Lab-Report.pdf)
 
 *The original Aspire README follows below.*
 
