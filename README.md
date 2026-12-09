@@ -8,21 +8,9 @@ This repository builds on [Aspire](https://github.com/allenai/aspire) (Mysore, C
 - One model class covering both the optimal-transport and text-supervision variants
 - Training, batching and evaluation extended to non-BERT models such as Qwen2
 
-**Files I added:**
-- `src/pre_process/extract_biomedical_entities.py`, `src/pre_process/extract_entities_mp.py`
-- `src/pre_process/pp_cocits.py`, `src/pre_process/pp_score.py`, `src/pre_process/pp_split_and_shuffle.py`
-- `src/learning/facetid_models/decoder_only_models.py`, `src/learning/facetid_models/loss_functions.py`
-- `src/learning/train_utils.py`
-- `scripts/run_train.sh`, `scripts/run_train_lora.sh`, `scripts/run_train_lora_7b.sh`, `scripts/run_eval.sh`, `scripts/run_evaluation.sh`, `scripts/run_eval_full_biomed_benchmark.sh`, `scripts/score.sh`, `scripts/sbatch_cosentbert_train_data.sh`, `scripts/sbatch_main_sentsim_train_model.sh`
-- Configs in `config/models_config/s2orcbiomed/hparam_opt/`: `cocite_gte_qwen2_1_5b_instruct_lora.json`, `cocite_gte_qwen2_1_5b_instruct_lora_test.json`, `ot_aspire_biomed_qwen1_5b_instruct.json`, `ts_aspire_biomed_qwen1_5b_instruct.json`, `ts_aspire_biomed_qwen1_5b_instruct_lora.json`, `ts_aspire_biomed_qwen7b_instruct_lora.json`, `ts_aspire_biomed_mistral_7b_instruct.json`, `ts_ot_aspire_biomed_qwen1_5b_instruct.json`
-
-**Original files I modified:**
-- `src/learning/facetid_models/disent_models.py`, `src/learning/facetid_models/pair_distances.py`, `src/learning/facetid_models/sentsim_models.py`
-- `src/learning/trainer.py`, `src/learning/main_fsim.py`, `src/learning/main_sentsim.py`, `src/learning/batchers.py`, `src/learning/predict_utils.py`, `src/learning/data_utils.py`
-- `src/evaluation/evaluate.py`, `src/evaluation/ranking_eval.py`, `src/evaluation/utils/models.py`, `src/evaluation/utils/datasets.py`
-- `src/pre_process/pp_gen_nearest.py`, `src/pre_process/extract_entities.py`, `src/pre_process/data_utils.py`
-- `examples/ex_aspire_consent.py`, `examples/ex_aspire_consent_multimatch.py`
-- `config/models_config/s2orcbiomed/cosentbert.json`, `requirements.txt`
+**Key files:**
+- Added: `src/pre_process/extract_biomedical_entities.py`, `src/learning/facetid_models/decoder_only_models.py`, `src/learning/facetid_models/loss_functions.py`
+- Modified: `src/learning/facetid_models/disent_models.py`, `src/learning/trainer.py`, `src/learning/main_fsim.py`, `src/evaluation/utils/models.py`
 
 **Full write-up:** [BioAspire-NLP-Lab-Report.pdf](BioAspire-NLP-Lab-Report.pdf) (also at [idopinto.com](https://idopinto.com/BioAspire-NLP-Lab-Report.pdf))
 
